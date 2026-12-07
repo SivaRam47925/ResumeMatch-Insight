@@ -1,0 +1,52 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+data/embeddings/
+
+# Model weights and cache
+models/cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Individual candidate matching results
+results/matching/
+results/evaluation/evaluation_pairs.csv
+results/resume_token_lengths.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Temporary and system files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.tar
+*.gz
+
+# Additional local analysis and diagnostic files
+results/job_token_lengths.csv
+scripts/test_embedding_model.py
